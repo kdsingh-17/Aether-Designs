@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Aether Designs' architectural portfolio featuring award-winning residential and commercial projects showcasing innovative design solutions.">
+    <meta name="keywords" content="architecture portfolio, architectural projects, design showcase, commercial architecture, residential design, sustainable buildings">
+    <meta name="author" content="Aether Designs">
+    <title>Portfolio | Aether Designs Architectural Projects</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+    <style>
+        /* Additional styles for portfolio page */
+        .portfolio-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .portfolio-hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        
+        .portfolio-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .portfolio-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .project-categories {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .category-btn {
+            padding: 10px 25px;
+            background: transparent;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+        
+        .category-btn.active,
+        .category-btn:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+        
+        .project-detail {
+            margin-bottom: 100px;
+            scroll-margin-top: 100px;
+        }
+        
+        .project-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .project-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .project-specs {
+            flex: 1;
+            min-width: 300px;
+            background: var(--light-color);
+            padding: 30px;
+            border-radius: var(--border-radius);
+        }
+        
+        .project-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .project-location {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .project-location i {
+            font-size: 1rem;
+        }
+        
+        .spec-item {
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+            padding-bottom: 10px;
+        }
+        
+        .spec-label {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+        
+        .spec-value {
+            color: var(--gray-color);
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .gallery-item {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            height: 300px;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+        
+        .project-description {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--gray-color);
+            margin-bottom: 40px;
+        }
+        
+        .project-highlights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .highlight-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+        
+        .highlight-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .highlight-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+        
+        .back-to-top {
+            text-align: center;
+            margin-top: 50px;
+        }
+        
+        .back-to-top a {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+        
+        .back-to-top a:hover {
+            color: var(--secondary-color);
+        }
+        
+        @media (max-width: 768px) {
+            .portfolio-hero {
+                height: 50vh;
+                margin-top: 70px;
+            }
+            
+            .portfolio-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .project-title {
+                font-size: 2rem;
+            }
+            
+            .project-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Aether<span>Designs</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="portfolio-hero-content">
+            <h1>Our Architectural Portfolio</h1>
+            <p>Discover our award-winning projects that showcase innovative design, sustainability, and exceptional craftsmanship</p>
+        </div>
+    </section>
+
+    <!-- Project Categories -->
+    <section class="section">
+        <div class="container">
+            <div class="project-categories">
+                <button class="category-btn active" data-category="all">All Projects</button>
+                <button class="category-btn" data-category="residential">Residential</button>
+                <button class="category-btn" data-category="commercial">Commercial</button>
+                <button class="category-btn" data-category="sustainable">Sustainable</button>
+            </div>
+
+            <!-- Urban Loft Residence Project -->
+            <div class="project-detail" id="urban-loft" data-category="residential">
+                <div class="project-header">
+                    <div class="project-info">
+                        <h2 class="project-title">Urban Loft Residence</h2>
+                        <div class="project-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Chicago, Illinois
+                        </div>
+                        <p class="project-description">
+                            This innovative urban loft transforms a former industrial warehouse into a stunning modern residence. 
+                            The design preserves the building's historical character while introducing contemporary elements that 
+                            create a seamless blend of old and new. The open-concept layout maximizes natural light and spatial 
+                            flexibility, catering to modern urban living.
+                        </p>
+                    </div>
+                    <div class="project-specs">
+                        <h3 style="color: var(--primary-color); margin-bottom: 20px;">Project Specifications</h3>
+                        <div class="spec-item">
+                            <span class="spec-label">Project Type:</span>
+                            <span class="spec-value">Residential Renovation</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Size:</span>
+                            <span class="spec-value">3,200 sq. ft.</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Year Completed:</span>
+                            <span class="spec-value">2022</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Duration:</span>
+                            <span class="spec-value">14 Months</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Awards:</span>
+                            <span class="spec-value">3 Industry Awards</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Urban Loft Exterior">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80" alt="Urban Loft Living Area">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2058&q=80" alt="Urban Loft Kitchen">
+                    </div>
+                </div>
+
+                <div class="project-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-recycle"></i>
+                        </div>
+                        <h4>Sustainable Materials</h4>
+                        <p>80% of materials were reclaimed or recycled from the original structure</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-sun"></i>
+                        </div>
+                        <h4>Natural Lighting</h4>
+                        <p>Strategic skylights and large windows maximize daylight throughout</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-wind"></i>
+                        </div>
+                        <h4>Energy Efficiency</h4>
+                        <p>50% reduction in energy consumption compared to similar properties</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coastal Retreat House Project -->
+            <div class="project-detail" id="coastal-retreat" data-category="residential sustainable">
+                <div class="project-header">
+                    <div class="project-info">
+                        <h2 class="project-title">Coastal Retreat House</h2>
+                        <div class="project-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Malibu, California
+                        </div>
+                        <p class="project-description">
+                            Nestled along the pristine Malibu coastline, this sustainable beachfront retreat harmonizes with 
+                            its natural surroundings while providing luxurious modern living. The design incorporates passive 
+                            solar principles, natural ventilation systems, and locally sourced materials to minimize environmental 
+                            impact while maximizing comfort and views of the Pacific Ocean.
+                        </p>
+                    </div>
+                    <div class="project-specs">
+                        <h3 style="color: var(--primary-color); margin-bottom: 20px;">Project Specifications</h3>
+                        <div class="spec-item">
+                            <span class="spec-label">Project Type:</span>
+                            <span class="spec-value">New Construction</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Size:</span>
+                            <span class="spec-value">4,500 sq. ft.</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Year Completed:</span>
+                            <span class="spec-value">2021</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Duration:</span>
+                            <span class="spec-value">18 Months</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Sustainability Rating:</span>
+                            <span class="spec-value">LEED Platinum</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Coastal House Exterior">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&auto=format&fit=crop&w=2052&q=80" alt="Coastal House Interior">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&auto=format&fit=crop&w=2068&q=80" alt="Coastal House Ocean View">
+                    </div>
+                </div>
+
+                <div class="project-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <h4>Stormwater Management</h4>
+                        <p>Advanced systems capture and reuse 90% of rainwater</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-solar-panel"></i>
+                        </div>
+                        <h4>Solar Energy</h4>
+                        <p>100% of energy needs met through integrated solar panels</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4>Coastal Protection</h4>
+                        <p>Designed to withstand coastal weather conditions and sea level rise</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modular Office Complex Project -->
+            <div class="project-detail" id="modular-office" data-category="commercial sustainable">
+                <div class="project-header">
+                    <div class="project-info">
+                        <h2 class="project-title">Modular Office Complex</h2>
+                        <div class="project-location">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Seattle, Washington
+                        </div>
+                        <p class="project-description">
+                            This innovative office complex redefines workplace design with its modular approach and 
+                            sustainable features. The building's flexible floor plans adapt to evolving business needs, 
+                            while green roofs, natural lighting systems, and smart technology create a healthy, 
+                            productive environment for employees. The design promotes collaboration while minimizing 
+                            environmental footprint.
+                        </p>
+                    </div>
+                    <div class="project-specs">
+                        <h3 style="color: var(--primary-color); margin-bottom: 20px;">Project Specifications</h3>
+                        <div class="spec-item">
+                            <span class="spec-label">Project Type:</span>
+                            <span class="spec-value">Commercial Development</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Size:</span>
+                            <span class="spec-value">85,000 sq. ft.</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Year Completed:</span>
+                            <span class="spec-value">2023</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Duration:</span>
+                            <span class="spec-value">24 Months</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label">Occupancy Rate:</span>
+                            <span class="spec-value">98%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1487956382158-bb926046304a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2072&q=80" alt="Office Complex Exterior">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80" alt="Office Interior Workspace">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80" alt="Office Collaboration Area">
+                    </div>
+                </div>
+
+                <div class="project-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h4>Green Roof</h4>
+                        <p>5,000 sq. ft. of living roof reduces urban heat island effect</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>Smart Building</h4>
+                        <p>IoT integration optimizes energy use and space utilization</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h4>Wellness Focus</h4>
+                        <p>Designed to promote employee health and productivity</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="back-to-top">
+                <a href="#"><i class="fas fa-arrow-up"></i> Back to Top</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Aether<span>Designs</span></a>
+                    <p>Creating architectural excellence since 2015.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 261 Design Avenue, Downtown Ranches<br>San Francisco, CA 94107</p>
+                    <p><i class="fas fa-phone"></i> +1 (253) 4487-9245</p>
+                    <p><i class="fas fa-envelope"></i> info@aetherdesigns.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Aether Designs. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Portfolio filtering functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryButtons = document.querySelectorAll('.category-btn');
+            const projects = document.querySelectorAll('.project-detail');
+            
+            categoryButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    categoryButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const category = this.getAttribute('data-category');
+                    
+                    // Show/hide projects based on category
+                    projects.forEach(project => {
+                        if (category === 'all') {
+                            project.style.display = 'block';
+                        } else {
+                            const projectCategories = project.getAttribute('data-category').split(' ');
+                            if (projectCategories.includes(category)) {
+                                project.style.display = 'block';
+                            } else {
+                                project.style.display = 'none';
+                            }
+                        }
+                    });
+                });
+            });
+            
+            // Back to top functionality
+            const backToTop = document.querySelector('.back-to-top a');
+            if (backToTop) {
+                backToTop.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    window.scrollTo({
+                        top: 0,
+                        behavior: 'smooth'
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>

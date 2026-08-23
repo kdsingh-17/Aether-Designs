@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aether Designs Concept Design Service: Transform your vision into architectural reality with our innovative design concepts and feasibility studies.">
+    <meta name="keywords" content="concept design, architectural concepts, design development, feasibility studies, initial design, architectural visualization">
+    <meta name="author" content="Aether Designs">
+    <title>Concept Design Service | Aether Designs Architectural Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+    <style>
+        /* Additional styles for service detail page */
+        .service-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .service-hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        
+        .service-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .service-overview {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 50px;
+            align-items: start;
+            margin-bottom: 60px;
+        }
+        
+        .service-description h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .service-description p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--gray-color);
+            margin-bottom: 20px;
+        }
+        
+        .service-highlights {
+            background: var(--light-color);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .service-highlights h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .highlight-list {
+            list-style: none;
+        }
+        
+        .highlight-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .highlight-list i {
+            color: var(--secondary-color);
+            margin-top: 3px;
+        }
+        
+        .process-section {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+        
+        .process-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .process-step {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 40px;
+            background: var(--secondary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+        }
+        
+        .step-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .process-step h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .deliverables-section {
+            margin: 80px 0;
+        }
+        
+        .deliverables-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .deliverable-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .deliverable-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .deliverable-icon {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .deliverable-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .deliverable-card p {
+            color: var(--gray-color);
+        }
+        
+        .service-cta-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .service-cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .service-cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .service-cta-section p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        
+        .service-cta-section .btn-primary {
+            background: white;
+            color: var(--primary-color);
+            padding: 15px 40px;
+            font-size: 1.1rem;
+        }
+        
+        .service-cta-section .btn-primary:hover {
+            background: var(--light-gray);
+            transform: translateY(-3px);
+        }
+        
+        .other-services {
+            padding: 80px 0 0;
+        }
+        
+        .services-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .service-nav-card {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .service-nav-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-nav-link {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
+        
+        .service-nav-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .service-nav-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .service-nav-card:hover .service-nav-img img {
+            transform: scale(1.05);
+        }
+        
+        .service-nav-content {
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .service-nav-icon {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        
+        .service-nav-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .service-nav-cta {
+            color: var(--secondary-color);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            margin-top: 15px;
+        }
+        
+        .service-nav-cta i {
+            margin-left: 5px;
+            transition: var(--transition);
+        }
+        
+        .service-nav-card:hover .service-nav-cta i {
+            transform: translateX(5px);
+        }
+        
+        @media (max-width: 992px) {
+            .service-overview {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .service-hero {
+                height: 50vh;
+                margin-top: 70px;
+            }
+            
+            .service-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .services-navigation {
+                flex-direction: column;
+            }
+            
+            .service-nav-card {
+                min-width: 100%;
+            }
+
+            .process-img {
+                height: 150px;
+                overflow: hidden;
+                border-radius: var(--border-radius);
+                margin-bottom: 20px;
+            }
+            
+            .process-img img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: var(--transition);
+            }
+            
+            .process-step:hover .process-img img {
+                transform: scale(1.05);
+            }
+
+
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Aether<span>Designs</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="service-hero">
+        <div class="service-hero-content">
+            <h1>Concept Design</h1>
+            <p>Transforming your vision into tangible architectural concepts that blend creativity with feasibility</p>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="section">
+        <div class="container">
+            <div class="service-overview">
+                <div class="service-description">
+                    <h2>Bringing Ideas to Life</h2>
+                    <p>Our Concept Design service is the crucial first step in transforming your architectural vision into reality. We work closely with you to understand your needs, aspirations, and constraints, developing innovative design concepts that capture the essence of your project.</p>
+                    <p>Through collaborative workshops and design exploration, we create multiple conceptual approaches that address functional requirements, aesthetic preferences, and budgetary considerations. Our process ensures that every concept is both inspiring and practical, setting a solid foundation for your project's success.</p>
+                    <p>We believe that great architecture begins with a strong concept. Our team of creative thinkers and problem-solvers will guide you through the initial design phase, helping you visualize possibilities and make informed decisions about your project's direction.</p>
+                </div>
+                <div class="service-highlights">
+                    <h3>Key Features</h3>
+                    <ul class="highlight-list">
+                        <li><i class="fas fa-check-circle"></i> Multiple design concepts</li>
+                        <li><i class="fas fa-check-circle"></i> 3D visualizations</li>
+                        <li><i class="fas fa-check-circle"></i> Feasibility studies</li>
+                        <li><i class="fas fa-check-circle"></i> Budget alignment</li>
+                        <li><i class="fas fa-check-circle"></i> Site analysis</li>
+                        <li><i class="fas fa-check-circle"></i> Regulatory review</li>
+                        <li><i class="fas fa-check-circle"></i> Material exploration</li>
+                        <li><i class="fas fa-check-circle"></i> Sustainability integration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Process -->
+    <section class="process-section">
+        <div class="container">
+            <h2 class="section-title">Our Design <span class="highlight">Process</span></h2>
+            <p class="section-subtitle">A structured approach to developing exceptional architectural concepts</p>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="process-img">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80" alt="Discovery Meeting">
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Discovery & Briefing</h3>
+                    <p>In-depth consultation to understand your vision, requirements, and project objectives.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="process-img">
+                        <img src="https://images.unsplash.com/photo-1543857778-c4a1a569e388?ixlib=rb-4.0.3&auto=format&fit=crop&w=2074&q=80" alt="Site Analysis">
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Site Analysis</h3>
+                    <p>Comprehensive assessment of site conditions, context, and regulatory constraints.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="process-img">
+                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1974&q=80" alt="Concept Sketches">
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Concept Development</h3>
+                    <p>Creation of multiple design concepts exploring different approaches and solutions.</p>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="process-img">
+                        <img src="https://images.unsplash.com/photo-1616587226154-91eab0a51dc7?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="3D Visualization">
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-object-group"></i>
+                    </div>
+                    <h3>Visualization</h3>
+                    <p>3D renderings and drawings to help visualize and refine the selected concept.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables -->
+    <section class="section deliverables-section">
+        <div class="container">
+            <h2 class="section-title">Concept Design <span class="highlight">Deliverables</span></h2>
+            <p class="section-subtitle">Comprehensive documentation to guide your project forward</p>
+            
+            <div class="deliverables-grid">
+                <div class="deliverable-card">
+                    <div class="deliverable-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Concept Sketches</h3>
+                    <p>Hand-drawn and digital sketches exploring design ideas and spatial relationships.</p>
+                </div>
+                
+                <div class="deliverable-card">
+                    <div class="deliverable-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>3D Models</h3>
+                    <p>Digital models allowing you to explore the design from every angle and perspective.</p>
+                </div>
+                
+                <div class="deliverable-card">
+                    <div class="deliverable-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Material Studies</h3>
+                    <p>Exploration of material options, finishes, and color palettes for your project.</p>
+                </div>
+                
+                <div class="deliverable-card">
+                    <div class="deliverable-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Feasibility Report</h3>
+                    <p>Detailed analysis of budget, timeline, and regulatory considerations.</p>
+                </div>
+                
+                <div class="deliverable-card">
+                    <div class="deliverable-icon">
+                        <i class="fas fa-sun"></i>
+                    </div>
+                    <h3>Site Studies</h3>
+                    <p>Analysis of sun path, wind patterns, and environmental factors affecting the design.</p>
+                </div>
+                
+                <div class="deliverable-card">
+                    <div class="deliverable-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Design Report</h3>
+                    <p>Comprehensive documentation of the concept design process and decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="service-cta-section">
+        <div class="container">
+            <div class="service-cta-content">
+                <h2>Ready to Develop Your Concept?</h2>
+                <p>Let's collaborate to create architectural concepts that exceed your expectations and set the stage for an exceptional project.</p>
+                <a href="contact.html" class="btn btn-primary">Start Your Concept Design</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Services Navigation -->
+    <section class="section other-services">
+        <div class="container">
+            <h2 class="section-title">Explore Our Other <span class="highlight">Services</span></h2>
+            
+            <div class="services-navigation">
+                <div class="service-nav-card">
+                    <a href="architectural-planning.html" class="service-nav-link">
+                        <div class="service-nav-img">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2073&q=80" alt="Architectural Planning">
+                        </div>
+                        <div class="service-nav-content">
+                            <div class="service-nav-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3>Architectural Planning</h3>
+                            <p>Detailed design development and technical documentation for construction.</p>
+                            <span class="service-nav-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="service-nav-card">
+                    <a href="sustainable-design.html" class="service-nav-link">
+                        <div class="service-nav-img">
+                            <img src="https://images.unsplash.com/photo-1487956382158-bb926046304a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2072&q=80" alt="Sustainable Design">
+                        </div>
+                        <div class="service-nav-content">
+                            <div class="service-nav-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Sustainable Design</h3>
+                            <p>Eco-friendly solutions focusing on energy efficiency and environmental impact.</p>
+                            <span class="service-nav-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Aether<span>Designs</span></a>
+                    <p>Creating architectural excellence since 2015.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 261 Design Avenue, Downtown Ranches<br>San Francisco, CA 94107</p>
+                    <p><i class="fas fa-phone"></i> +1 (253) 4487-9245</p>
+                    <p><i class="fas fa-envelope"></i> info@aetherdesigns.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Aether Designs. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

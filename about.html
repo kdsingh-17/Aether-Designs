@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Aether Designs - Our philosophy, team, and commitment to sustainable architectural innovation since 2015.">
+    <meta name="keywords" content="architecture firm, design philosophy, sustainable architecture, architectural team, company history, design approach">
+    <meta name="author" content="Aether Designs">
+    <title>About Us | Aether Designs Architectural Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+    <style>
+        /* Additional styles for about page */
+        .about-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .about-hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        
+        .about-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .about-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .philosophy-section {
+            background-color: var(--light-color);
+        }
+        
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .philosophy-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .philosophy-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .philosophy-icon {
+            font-size: 3rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .philosophy-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .team-section {
+            text-align: center;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .team-member {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+        
+        .member-img {
+            height: 300px;
+            overflow: hidden;
+        }
+        
+        .member-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .team-member:hover .member-img img {
+            transform: scale(1.05);
+        }
+        
+        .member-info {
+            padding: 30px;
+        }
+        
+        .member-name {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        
+        .member-role {
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        
+        .member-bio {
+            color: var(--gray-color);
+            margin-bottom: 20px;
+        }
+        
+        .member-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .member-social a {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+        
+        .member-social a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .awards-section {
+            background-color: var(--light-color);
+        }
+        
+        .awards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .award-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .award-year {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .award-name {
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .award-org {
+            color: var(--gray-color);
+            font-style: italic;
+        }
+        
+        .timeline-section {
+            position: relative;
+            padding: 80px 0;
+        }
+        
+        .timeline-section::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: var(--secondary-color);
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 60px;
+            width: 45%;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            margin-left: 5%;
+        }
+        
+        .timeline-item:nth-child(even) {
+            margin-left: 50%;
+        }
+        
+        .timeline-year {
+            position: absolute;
+            top: 0;
+            width: 80px;
+            height: 80px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-year {
+            right: -100px;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-year {
+            left: -100px;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .timeline-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .cta-about {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .cta-about h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .cta-about p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-about .btn-primary {
+            background: white;
+            color: var(--primary-color);
+        }
+        
+        .cta-about .btn-primary:hover {
+            background: var(--light-gray);
+        }
+        
+        @media (max-width: 992px) {
+            .timeline-section::before {
+                left: 30px;
+            }
+            
+            .timeline-item {
+                width: calc(100% - 80px);
+                margin-left: 80px !important;
+            }
+            
+            .timeline-year {
+                left: -100px !important;
+                right: auto !important;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .about-hero {
+                height: 50vh;
+                margin-top: 70px;
+            }
+            
+            .about-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Aether<span>Designs</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="about-hero-content">
+            <h1>Our Story & Philosophy</h1>
+            <p>Creating architectural excellence through innovation, sustainability, and human-centered design since 2015</p>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Story</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Founded in 2015 by visionary architect Elena Rodriguez, Aether Designs began as a small studio with a big mission: to redefine architecture for the modern world. What started as a team of three passionate designers has grown into an award-winning firm with 15 talented professionals.</p>
+                    <p>Our journey began in a modest San Francisco loft, where we worked on residential renovations. Today, we've expanded our expertise to include commercial spaces, sustainable developments, and urban planning projects across the United States.</p>
+                    <p>Throughout our growth, our core values have remained unchanged: innovation, sustainability, and client-focused design. We believe that great architecture should not only be beautiful but also functional, sustainable, and meaningful to the people who use it.</p>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2073&q=80" alt="Aether Designs Studio">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Philosophy -->
+    <section class="section philosophy-section">
+        <div class="container">
+            <h2 class="section-title">Design <span class="highlight">Philosophy</span></h2>
+            <p class="section-subtitle">Three principles that guide every project we undertake</p>
+            
+            <div class="philosophy-grid">
+                <div class="philosophy-card">
+                    <div class="philosophy-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Innovation</h3>
+                    <p>We embrace new technologies, materials, and design approaches to create solutions that are both forward-thinking and timeless.</p>
+                </div>
+                
+                <div class="philosophy-card">
+                    <div class="philosophy-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainability</h3>
+                    <p>Every design decision considers environmental impact, from material selection to energy efficiency and long-term resilience.</p>
+                </div>
+                
+                <div class="philosophy-card">
+                    <div class="philosophy-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Human-Centered</h3>
+                    <p>We design spaces that enhance human experience, promoting wellbeing, productivity, and connection to the environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <!-- Our Team -->
+    <section class="section team-section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Team</span></h2>
+            <p class="section-subtitle">Meet the talented professionals behind our award-winning designs</p>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Elena Rodriguez">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Elena Rodriguez</h3>
+                        <div class="member-role">Founder & Principal Architect</div>
+                        <p class="member-bio">With over 15 years of experience, Elena leads our design vision with a focus on sustainable innovation.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=2067&q=80" alt="Marcus Chen">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Marcus Chen</h3>
+                        <div class="member-role">Lead Designer</div>
+                        <p class="member-bio">Specializing in residential architecture, Marcus brings creativity and technical precision to every project.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-behance"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="https://images.unsplash.com/photo-1567532939604-b6b5b0db2604?ixlib=rb-4.0.3&auto=format&fit=crop&w=2067&q=80" alt="Sarah Johnson">
+                    </div>
+                    <div class="member-info">
+                        <h3 class="member-name">Sarah Johnson</h3>
+                        <div class="member-role">Sustainability Director</div>
+                        <p class="member-bio">Sarah ensures all projects meet our high environmental standards and implements green building strategies.</p>
+                        <div class="member-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards & Recognition -->
+    <section class="section awards-section">
+        <div class="container">
+            <h2 class="section-title">Awards & <span class="highlight">Recognition</span></h2>
+            <p class="section-subtitle">Industry recognition for our commitment to architectural excellence</p>
+            
+            <div class="awards-grid">
+                <div class="award-card">
+                    <div class="award-year">2023</div>
+                    <div class="award-name">Sustainable Design Award</div>
+                    <div class="award-org">American Institute of Architects</div>
+                </div>
+                
+                <div class="award-card">
+                    <div class="award-year">2022</div>
+                    <div class="award-name">Innovation in Architecture</div>
+                    <div class="award-org">Architectural Digest</div>
+                </div>
+                
+                <div class="award-card">
+                    <div class="award-year">2021</div>
+                    <div class="award-name">LEED Platinum Certification</div>
+                    <div class="award-org">U.S. Green Building Council</div>
+                </div>
+                
+                <div class="award-card">
+                    <div class="award-year">2020</div>
+                    <div class="award-name">Residential Design Excellence</div>
+                    <div class="award-org">National Association of Home Builders</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Timeline -->
+    <section class="section timeline-section">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Journey</span></h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2015</div>
+                <div class="timeline-content">
+                    <h3>Foundation</h3>
+                    <p>Aether Designs founded by Elena Rodriguez in San Francisco. First project: Urban Loft Residence renovation.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2017</div>
+                <div class="timeline-content">
+                    <h3>Expansion</h3>
+                    <p>Team grows to 8 members. First commercial project: Downtown Tech Hub office design.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2019</div>
+                <div class="timeline-content">
+                    <h3>Sustainability Focus</h3>
+                    <p>Launched dedicated sustainability division. Achieved first LEED Platinum certification.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2022</div>
+                <div class="timeline-content">
+                    <h3>Award Recognition</h3>
+                    <p>Received Sustainable Design Award from AIA. Team expands to 15 professionals.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-year">2023</div>
+                <div class="timeline-content">
+                    <h3>Current</h3>
+                    <p>Working on 12+ active projects across residential, commercial, and sustainable sectors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-about">
+        <div class="container">
+            <h2>Ready to Create Something Extraordinary?</h2>
+            <p>Let's collaborate to bring your architectural vision to life with our innovative and sustainable approach.</p>
+            <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Aether<span>Designs</span></a>
+                    <p>Creating architectural excellence since 2015.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 261 Design Avenue, Downtown Ranches<br>San Francisco, CA 94107</p>
+                    <p><i class="fas fa-phone"></i> +1 (253) 4487-9245</p>
+                    <p><i class="fas fa-envelope"></i> info@aetherdesigns.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Aether Designs. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aether Designs - Innovative architectural solutions blending form, function, and sustainability. Award-winning architectural design studio.">
+    <meta name="keywords" content="architecture, design, sustainable architecture, modern design, architectural portfolio, building design">
+    <meta name="author" content="Aether Designs">
+    <title>Aether Designs | Architectural Innovation Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Aether<span>Designs</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2068&q=80');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Redefining Spaces, <span class="highlight">Elevating Experiences</span></h1>
+            <p class="hero-subtitle">We design architectural solutions that harmonize aesthetics, functionality, and sustainability for a better living environment.</p>
+            <a href="portfolio.html" class="btn btn-primary">View Our Work</a>
+            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+        </div>
+        <div class="hero-scroll">
+            <a href="#services"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- Portfolio Preview Section -->
+    <section class="section portfolio-preview" id="portfolio">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="highlight">Projects</span></h2>
+            <p class="section-subtitle">A selection of our award-winning architectural designs</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Urban Loft Residence with modern industrial design">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Urban Loft Residence</h3>
+                        <p>Modern industrial design in downtown Chicago featuring repurposed materials and open-concept living.</p>
+                        <a href="portfolio.html#urban-loft" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Coastal Retreat House on beachfront">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Coastal Retreat House</h3>
+                        <p>Sustainable beachfront property in Malibu with passive solar design and natural ventilation systems.</p>
+                        <a href="portfolio.html#coastal-retreat" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="portfolio-item">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1487956382158-bb926046304a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80" alt="Modern office building with glass facade">
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Modular Office Complex</h3>
+                        <p>Adaptable workspace in Seattle with green roofs, natural lighting, and flexible floor plans.</p>
+                        <a href="portfolio.html#modular-office" class="portfolio-link">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;">
+                <a href="portfolio.html" class="btn btn-primary">View Full Portfolio</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our <span class="highlight">Services</span></h2>
+            <p class="section-subtitle">Comprehensive architectural solutions from concept to completion</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <a href="concept-design.html" class="service-link">
+                        <div class="service-img">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" alt="Architect drawing conceptual design">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-drafting-compass"></i>
+                            </div>
+                            <h3>Concept Design</h3>
+                            <p>Initial design concepts and feasibility studies that align with your vision and budget requirements.</p>
+                            <span class="service-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <a href="architectural-planning.html" class="service-link">
+                        <div class="service-img">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2073&q=80" alt="Architectural blueprints and plans">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3>Architectural Planning</h3>
+                            <p>Detailed architectural plans, 3D visualizations, and technical documentation for construction.</p>
+                            <span class="service-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <a href="sustainable-design.html" class="service-link">
+                        <div class="service-img">
+                            <img src="https://images.unsplash.com/photo-1487956382158-bb926046304a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80" alt="Sustainable green building design">
+                        </div>
+                        <div class="service-content">
+                            <div class="service-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Sustainable Design</h3>
+                            <p>Eco-friendly solutions focusing on energy efficiency, material selection, and environmental impact.</p>
+                            <span class="service-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="section about-preview" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About <span class="highlight">Aether Designs</span></h2>
+                    <p>Founded in 2015, Aether Designs is an award-winning architectural studio specializing in innovative residential and commercial spaces. Our philosophy centers on the harmonious integration of form, function, and environmental responsibility.</p>
+                    <p>We believe architecture should not only serve practical needs but also inspire and elevate human experience. Our team of licensed architects and designers bring diverse perspectives to each project, ensuring unique solutions tailored to our clients' needs.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>75+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>12</h3>
+                            <p>Industry Awards</p>
+                        </div>
+                        <div class="stat">
+                            <h3>15</h3>
+                            <p>Team Members</p>
+                        </div>
+                    </div>
+                    <a href="about.html" class="btn btn-secondary" style="margin-top: 30px;">Learn More About Us</a>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80" alt="Architectural studio workspace with design materials">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="section contact-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Bring Your Vision to Life?</h2>
+                <p>Contact us today to discuss your architectural project. Let's create something extraordinary together.</p>
+                <a href="contact.html" class="btn btn-primary">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Aether<span>Designs</span></a>
+                    <p>Creating architectural excellence since 2015.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 261 Design Avenue, Downtown Ranches<br>San Francisco, CA 94107</p>
+                    <p><i class="fas fa-phone"></i> +1 (253) 4487-9245</p>
+                    <p><i class="fas fa-envelope"></i> info@aetherdesigns.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Aether Designs. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aether Designs Architectural Planning Service: Comprehensive design development, technical documentation, and construction preparation for your building project.">
+    <meta name="keywords" content="architectural planning, construction documents, building permits, technical drawings, design development, construction planning">
+    <meta name="author" content="Aether Designs">
+    <title>Architectural Planning Service | Aether Designs Technical Documentation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏛️</text></svg>">
+    <style>
+
+        .phase-img-container {
+            height: 150px;
+            overflow: hidden;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+        }
+        
+        .phase-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .phase-content:hover .phase-img-container img {
+            transform: scale(1.05);
+        }
+
+        /* Additional styles for architectural planning page */
+        .service-hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=2073&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .service-hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+        
+        .service-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .service-hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .service-overview {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 50px;
+            align-items: start;
+            margin-bottom: 60px;
+        }
+        
+        .service-description h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+        
+        .service-description p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: var(--gray-color);
+            margin-bottom: 20px;
+        }
+        
+        .service-highlights {
+            background: var(--light-color);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .service-highlights h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .highlight-list {
+            list-style: none;
+        }
+        
+        .highlight-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        
+        .highlight-list i {
+            color: var(--secondary-color);
+            margin-top: 3px;
+        }
+        
+        .planning-phases {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+        
+        .phases-timeline {
+            position: relative;
+            max-width: 1000px;
+            margin: 50px auto 0;
+        }
+        
+        .phase-item {
+            display: grid;
+            grid-template-columns: 150px 1fr;
+            gap: 30px;
+            margin-bottom: 50px;
+            align-items: start;
+        }
+        
+        .phase-number {
+            width: 60px;
+            height: 60px;
+            background: var(--secondary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.5rem;
+        }
+        
+        .phase-content {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+        
+        .phase-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .phase-content::before {
+            content: '';
+            position: absolute;
+            left: -20px;
+            top: 30px;
+            width: 20px;
+            height: 2px;
+            background: var(--secondary-color);
+        }
+        
+        .documentation-section {
+            margin: 80px 0;
+        }
+        
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .document-card {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-left: 4px solid var(--secondary-color);
+        }
+        
+        .document-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .document-icon {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .document-card h3 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .document-card p {
+            color: var(--gray-color);
+            margin-bottom: 20px;
+        }
+        
+        .document-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .document-tag {
+            background: var(--light-color);
+            color: var(--primary-color);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .permits-section {
+            background-color: var(--light-color);
+            padding: 80px 0;
+        }
+        
+        .permits-process {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        .permit-step {
+            background: white;
+            padding: 30px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .permit-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+        
+        .permit-step h3 {
+            font-size: 1.3rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .service-cta-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .service-cta-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .service-cta-section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .service-cta-section p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+        
+        .service-cta-section .btn-primary {
+            background: white;
+            color: var(--primary-color);
+            padding: 15px 40px;
+            font-size: 1.1rem;
+        }
+        
+        .service-cta-section .btn-primary:hover {
+            background: var(--light-gray);
+            transform: translateY(-3px);
+        }
+        
+        .other-services {
+            padding: 80px 0 0;
+        }
+        
+        .services-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .service-nav-card {
+            flex: 1;
+            min-width: 300px;
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .service-nav-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-nav-link {
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
+        
+        .service-nav-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        
+        .service-nav-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .service-nav-card:hover .service-nav-img img {
+            transform: scale(1.05);
+        }
+        
+        .service-nav-content {
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .service-nav-icon {
+            font-size: 2rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+        }
+        
+        .service-nav-content h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .service-nav-cta {
+            color: var(--secondary-color);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            margin-top: 15px;
+        }
+        
+        .service-nav-cta i {
+            margin-left: 5px;
+            transition: var(--transition);
+        }
+        
+        .service-nav-card:hover .service-nav-cta i {
+            transform: translateX(5px);
+        }
+        
+        @media (max-width: 992px) {
+            .service-overview {
+                grid-template-columns: 1fr;
+            }
+            
+            .phase-item {
+                grid-template-columns: 1fr;
+            }
+            
+            .phase-content::before {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .service-hero {
+                height: 50vh;
+                margin-top: 70px;
+            }
+            
+            .service-hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .services-navigation {
+                flex-direction: column;
+            }
+            
+            .service-nav-card {
+                min-width: 100%;
+            }
+
+            .phase-img {
+                height: 150px !important;
+                max-height: 150px !important;
+                overflow: hidden !important;
+                border-radius: var(--border-radius) !important;
+                margin-bottom: 20px !important;
+                width: 100% !important;
+            }
+            
+            .phase-img img {
+                width: 100% !important;
+                height: 150px !important;
+                max-height: 150px !important;
+                object-fit: cover !important;
+                transition: var(--transition) !important;
+                display: block !important;
+            }
+            
+            .phase-content:hover .phase-img img {
+                transform: scale(1.05) !important;
+            }
+            
+            /* Ensure phase-content has proper spacing */
+            .phase-content {
+                background: white;
+                padding: 25px;
+                border-radius: var(--border-radius);
+                box-shadow: var(--shadow);
+                position: relative;
+                overflow: hidden;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">Aether<span>Designs</span></a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="index.html#services">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="service-hero">
+        <div class="service-hero-content">
+            <h1>Architectural Planning</h1>
+            <p>Comprehensive design development and technical documentation for successful construction execution</p>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="section">
+        <div class="container">
+            <div class="service-overview">
+                <div class="service-description">
+                    <h2>From Concept to Construction</h2>
+                    <p>Our Architectural Planning service transforms approved concepts into detailed, buildable designs. This critical phase bridges the gap between creative vision and practical construction, ensuring every aspect of your project is carefully considered and documented.</p>
+                    <p>We develop comprehensive architectural plans that address structural requirements, building systems, material specifications, and regulatory compliance. Our detailed documentation provides contractors with clear instructions, minimizing errors and ensuring your vision is accurately realized.</p>
+                    <p>With meticulous attention to detail, we coordinate all architectural, structural, and MEP (Mechanical, Electrical, Plumbing) systems, ensuring seamless integration and optimal performance of your building.</p>
+                </div>
+                <div class="service-highlights">
+                    <h3>Planning Expertise</h3>
+                    <ul class="highlight-list">
+                        <li><i class="fas fa-check-circle"></i> Detailed construction drawings</li>
+                        <li><i class="fas fa-check-circle"></i> Structural engineering coordination</li>
+                        <li><i class="fas fa-check-circle"></i> MEP systems integration</li>
+                        <li><i class="fas fa-check-circle"></i> Material specifications</li>
+                        <li><i class="fas fa-check-circle"></i> Building code compliance</li>
+                        <li><i class="fas fa-check-circle"></i> Cost estimation</li>
+                        <li><i class="fas fa-check-circle"></i> Permit documentation</li>
+                        <li><i class="fas fa-check-circle"></i> Contractor bidding packages</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planning Phases -->
+    <section class="planning-phases">
+        <div class="container">
+            <h2 class="section-title">Planning <span class="highlight">Phases</span></h2>
+            <p class="section-subtitle">A systematic approach to developing comprehensive architectural plans</p>
+            
+            <div class="phases-timeline">
+                <div class="phase-item">
+                    <div class="phase-number">1</div>
+                    <div class="phase-content">
+                        <div class="phase-img-container">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Schematic Design">
+                        </div>
+                        <h3>Schematic Design</h3>
+                        <p>Developing the approved concept into preliminary floor plans, elevations, and sections. Establishing spatial relationships, room sizes, and basic building systems.</p>
+                    </div>
+                </div>
+                
+                <div class="phase-item">
+                    <div class="phase-number">2</div>
+                    <div class="phase-content">
+                        <div class="phase-img-container">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Design Development">
+                        </div>
+                        <h3>Design Development</h3>
+                        <p>Refining the design with detailed drawings, material selections, and system specifications. Coordinating with engineering consultants for structural and MEP systems.</p>
+                    </div>
+                </div>
+                
+                <div class="phase-item">
+                    <div class="phase-number">3</div>
+                    <div class="phase-content">
+                        <div class="phase-img-container">
+                            <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Construction Documents">
+                        </div>
+                        <h3>Construction Documents</h3>
+                        <p>Producing comprehensive drawings and specifications for contractor bidding and construction. Including detailed dimensions, materials, and installation methods.</p>
+                    </div>
+                </div>
+                
+                <div class="phase-item">
+                    <div class="phase-number">4</div>
+                    <div class="phase-content">
+                        <div class="phase-img-container">
+                            <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="Permit Documentation">
+                        </div>
+                        <h3>Permit Documentation</h3>
+                        <p>Preparing and submitting all required documentation for building permits and regulatory approvals. Coordinating with local authorities throughout the approval process.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documentation -->
+    <section class="section documentation-section">
+        <div class="container">
+            <h2 class="section-title">Comprehensive <span class="highlight">Documentation</span></h2>
+            <p class="section-subtitle">Detailed drawings and specifications for successful project execution</p>
+            
+            <div class="documents-grid">
+                <div class="document-card">
+                    <div class="document-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Architectural Drawings</h3>
+                    <p>Complete set of floor plans, elevations, sections, and details showing all architectural elements and finishes.</p>
+                    <div class="document-tags">
+                        <span class="document-tag">Floor Plans</span>
+                        <span class="document-tag">Elevations</span>
+                        <span class="document-tag">Sections</span>
+                    </div>
+                </div>
+                
+                <div class="document-card">
+                    <div class="document-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3>3D Models & Renderings</h3>
+                    <p>Detailed digital models and photorealistic renderings for visualization and coordination purposes.</p>
+                    <div class="document-tags">
+                        <span class="document-tag">BIM Models</span>
+                        <span class="document-tag">Renderings</span>
+                        <span class="document-tag">Walkthroughs</span>
+                    </div>
+                </div>
+                
+                <div class="document-card">
+                    <div class="document-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Specifications</h3>
+                    <p>Detailed written descriptions of materials, finishes, equipment, and installation requirements.</p>
+                    <div class="document-tags">
+                        <span class="document-tag">Material Specs</span>
+                        <span class="document-tag">Finish Schedules</span>
+                        <span class="document-tag">Equipment</span>
+                    </div>
+                </div>
+                
+                <div class="document-card">
+                    <div class="document-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Structural Drawings</h3>
+                    <p>Coordinated structural engineering drawings showing foundations, framing, and structural systems.</p>
+                    <div class="document-tags">
+                        <span class="document-tag">Foundation Plans</span>
+                        <span class="document-tag">Framing Plans</span>
+                        <span class="document-tag">Structural Details</span>
+                    </div>
+                </div>
+                
+                <div class="document-card">
+                    <div class="document-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>MEP Drawings</h3>
+                    <p>Mechanical, electrical, and plumbing system drawings showing all equipment and distribution.</p>
+                    <div class="document-tags">
+                        <span class="document-tag">HVAC</span>
+                        <span class="document-tag">Electrical</span>
+                        <span class="document-tag">Plumbing</span>
+                    </div>
+                </div>
+                
+                <div class="document-card">
+                    <div class="document-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Code Analysis</h3>
+                    <p>Comprehensive review demonstrating compliance with all applicable building codes and regulations.</p>
+                    <div class="document-tags">
+                        <span class="document-tag">Building Code</span>
+                        <span class="document-tag">Fire Safety</span>
+                        <span class="document-tag">Accessibility</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Permits & Approvals -->
+    <section class="permits-section">
+        <div class="container">
+            <h2 class="section-title">Permits & <span class="highlight">Approvals</span></h2>
+            <p class="section-subtitle">Navigating the regulatory process for smooth project progression</p>
+            
+            <div class="permits-process">
+                <div class="permit-step">
+                    <div class="permit-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Document Preparation</h3>
+                    <p>Compiling all required drawings, calculations, and documentation for permit submission.</p>
+                </div>
+                
+                <div class="permit-step">
+                    <div class="permit-icon">
+                        <i class="fas fa-share-square"></i>
+                    </div>
+                    <h3>Application Submission</h3>
+                    <p>Submitting complete permit applications to relevant authorities and tracking progress.</p>
+                </div>
+                
+                <div class="permit-step">
+                    <div class="permit-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Agency Coordination</h3>
+                    <p>Liaising with review agencies, responding to comments, and addressing requirements.</p>
+                </div>
+                
+                <div class="permit-step">
+                    <div class="permit-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Approval & Issuance</h3>
+                    <p>Securing final approvals and permits required for construction commencement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="service-cta-section">
+        <div class="container">
+            <div class="service-cta-content">
+                <h2>Ready for Detailed Planning?</h2>
+                <p>Let us transform your concept into comprehensive architectural plans ready for construction.</p>
+                <a href="contact.html" class="btn btn-primary">Start Architectural Planning</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Services Navigation -->
+    <section class="section other-services">
+        <div class="container">
+            <h2 class="section-title">Explore Our Other <span class="highlight">Services</span></h2>
+            
+            <div class="services-navigation">
+                <div class="service-nav-card">
+                    <a href="concept-design.html" class="service-nav-link">
+                        <div class="service-nav-img">
+                            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=2071&q=80" alt="Concept Design">
+                        </div>
+                        <div class="service-nav-content">
+                            <div class="service-nav-icon">
+                                <i class="fas fa-drafting-compass"></i>
+                            </div>
+                            <h3>Concept Design</h3>
+                            <p>Initial design concepts and feasibility studies aligned with your vision and budget.</p>
+                            <span class="service-nav-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+                
+                <div class="service-nav-card">
+                    <a href="sustainable-design.html" class="service-nav-link">
+                        <div class="service-nav-img">
+                            <img src="https://images.unsplash.com/photo-1487956382158-bb926046304a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2072&q=80" alt="Sustainable Design">
+                        </div>
+                        <div class="service-nav-content">
+                            <div class="service-nav-icon">
+                                <i class="fas fa-leaf"></i>
+                            </div>
+                            <h3>Sustainable Design</h3>
+                            <p>Eco-friendly solutions focusing on energy efficiency and environmental impact.</p>
+                            <span class="service-nav-cta">Learn More <i class="fas fa-arrow-right"></i></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html" class="logo">Aether<span>Designs</span></a>
+                    <p>Creating architectural excellence since 2015.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 261 Design Avenue, Downtown Ranches<br>San Francisco, CA 94107</p>
+                    <p><i class="fas fa-phone"></i> +1 (253) 4487-9245</p>
+                    <p><i class="fas fa-envelope"></i> info@aetherdesigns.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Aether Designs. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
